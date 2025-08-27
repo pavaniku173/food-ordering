@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="ConsoleAppender" target="SYSTEM_OUT"/>
+        <File name="ApplicationLogFile" fileName="application.log"/>
+        <File name="AspectLogFile" fileName="aspect.log"/>
+    </Appenders>
+    <Loggers>
+        <Root level="INFO">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="ApplicationLogFile"/>
+        </Root>
+        <Logger name="com.info.food_ordering" level="INFO" additivity="false">
+            <AppenderRef ref="AspectLogFile"/>
+        </Logger>
+    </Loggers>
+</Configuration>

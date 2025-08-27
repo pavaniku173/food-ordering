@@ -1,0 +1,16 @@
+package com.info.food_ordering;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.EnableAspectJAutoProxy;
+
+@SpringBootApplication
+@EnableAspectJAutoProxy
+
+public class FoodOrderingApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(FoodOrderingApplication.class, args);
+	}
+
+}

@@ -1,0 +1,87 @@
+Starting FoodOrderingApplication using Java 17.0.9 with PID 47923 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 8.608 seconds (process running for 9.943)
+Starting FoodOrderingApplication using Java 17.0.9 with PID 48069 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 8.513 seconds (process running for 9.815)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+Starting FoodOrderingApplication using Java 17.0.9 with PID 48324 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 6.69 seconds (process running for 7.86)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+Starting FoodOrderingApplication using Java 17.0.9 with PID 48589 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 6.85 seconds (process running for 8.067)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+
+    select
+        i1_0.food_order_id,
+        i1_0.item_name,
+        i1_0.price_per_unit,
+        i1_0.quantity 
+    from
+        food_order_items i1_0 
+    where
+        i1_0.food_order_id=?
+Optional[FoodOrder{id=3, customerName='kalyani', orderDate=2025-04-30T09:25:25.047756, deliveryAddress='Guntur', totalPrice=56.7, items=[OrderItem{itemName='biryani', quantity=1, pricePerUnit=20.0}, OrderItem{itemName='coke', quantity=1, pricePerUnit=2.0}]}] 
+Starting FoodOrderingApplication using Java 17.0.9 with PID 48939 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 8.288 seconds (process running for 9.395)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+runs only if there is error in findby id, id not found / by zero
+Starting FoodOrderingApplication using Java 17.0.9 with PID 49002 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 6.966 seconds (process running for 8.096)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+
+    select
+        i1_0.food_order_id,
+        i1_0.item_name,
+        i1_0.price_per_unit,
+        i1_0.quantity 
+    from
+        food_order_items i1_0 
+    where
+        i1_0.food_order_id=?
+Optional[FoodOrder{id=3, customerName='kalyani', orderDate=2025-04-30T09:25:25.047756, deliveryAddress='Guntur', totalPrice=56.7, items=[OrderItem{itemName='biryani', quantity=1, pricePerUnit=20.0}, OrderItem{itemName='coke', quantity=1, pricePerUnit=2.0}]}] 
+Starting FoodOrderingApplication using Java 17.0.9 with PID 49132 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 7.101 seconds (process running for 8.24)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+
+    select
+        i1_0.food_order_id,
+        i1_0.item_name,
+        i1_0.price_per_unit,
+        i1_0.quantity 
+    from
+        food_order_items i1_0 
+    where
+        i1_0.food_order_id=?
+Optional[FoodOrder{id=3, customerName='kalyani', orderDate=2025-04-30T09:25:25.047756, deliveryAddress='Guntur', totalPrice=56.7, items=[OrderItem{itemName='biryani', quantity=1, pricePerUnit=20.0}, OrderItem{itemName='coke', quantity=1, pricePerUnit=2.0}]}] 
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+
+    select
+        i1_0.food_order_id,
+        i1_0.item_name,
+        i1_0.price_per_unit,
+        i1_0.quantity 
+    from
+        food_order_items i1_0 
+    where
+        i1_0.food_order_id=?
+Optional[FoodOrder{id=3, customerName='kalyani', orderDate=2025-04-30T09:25:25.047756, deliveryAddress='Guntur', totalPrice=56.7, items=[OrderItem{itemName='biryani', quantity=1, pricePerUnit=20.0}, OrderItem{itemName='coke', quantity=1, pricePerUnit=2.0}]}] 
+Starting FoodOrderingApplication using Java 17.0.9 with PID 49160 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 6.892 seconds (process running for 8.048)
+before findbyid method: Optional com.info.food_ordering.foodcontroller.FoodOrderController.findById(Long) 3
+runs only if there is error in findby id, id not found 3 / by zero
+Starting FoodOrderingApplication using Java 17.0.9 with PID 8218 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 10.811 seconds (process running for 13.506)
+Starting FoodOrderingApplication using Java 17.0.9 with PID 8681 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 8.392 seconds (process running for 9.737)
+Starting FoodOrderingApplication using Java 17.0.9 with PID 10465 (/Users/pavanikurra/IdeaProjects/food-ordering/target/classes started by pavanikurra in /Users/pavanikurra/IdeaProjects/food-ordering)
+No active profile set, falling back to 1 default profile: "default"
+Started FoodOrderingApplication in 7.775 seconds (process running for 9.308)
